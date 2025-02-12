@@ -1,6 +1,6 @@
 A faire:
-* [ ] accueil
-* [ ] connexion
+* accueil
+* connexion
 
 En cours:
 
