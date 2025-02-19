@@ -10,6 +10,15 @@
 * interface de classement de la semaine
 
 ## Ultérieurement
+* Gestion d'amis
+* Création de compte / Login
+* Upload de défis
+* Gestion des votes
+* Gestion des classements
+* Sauvegarde des défis
+* Sharesheet classement et défis
+* 
+
 
 # En cours:
 
