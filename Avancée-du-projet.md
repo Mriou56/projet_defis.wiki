@@ -22,6 +22,7 @@
 * Paramètres
 * Suggestion de défis
 * Suppression de compte
+* Gestion des pseudos inapproprié ou similaire à un existant
 
 # En cours:
 
