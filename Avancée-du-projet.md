@@ -1,4 +1,6 @@
-A faire pour version alpha:
+# A faire:
+
+## Alpha
 * interface d'accueil
 * interface de connexion
 * Barre de navigation
@@ -7,6 +9,8 @@ A faire pour version alpha:
 * interface de vote
 * interface de classement de la semaine
 
-En cours:
+## Ultérieurement
 
-Terminé:
+# En cours:
+
+# Terminé:
