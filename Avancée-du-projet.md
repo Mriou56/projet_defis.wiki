@@ -2,11 +2,11 @@
 
 ## Alpha
 * interface d'accueil (Margot)
-* interface de connexion
-* Barre de navigation
-* interface d'amis (bouton retour après recherche)
-* interface de profil
-* interface de vote
+* interface de connexion (Matthieu)
+* Barre de navigation (Matthieu)
+* interface d'amis (bouton retour après recherche) (Julien)
+* interface de profil (Margot)
+* interface de vote (Julien)
 * interface de classement de la semaine (Julien)
 
 ## Ultérieurement
