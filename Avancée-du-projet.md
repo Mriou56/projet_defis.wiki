@@ -17,8 +17,11 @@
 * Gestion des classements
 * Sauvegarde des défis
 * Sharesheet classement et défis
-* 
 
+## Idéalement
+* Paramètres
+* Suggestion de défis
+* Suppression de compte
 
 # En cours:
 
