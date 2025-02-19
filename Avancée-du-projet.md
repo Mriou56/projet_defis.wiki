@@ -1,7 +1,6 @@
 # A faire:
 
 ## Alpha
-* interface d'accueil (Margot)
 * interface de connexion (Matthieu)
 * Barre de navigation (Matthieu)
 * interface d'amis (bouton retour après recherche) (Julien)
@@ -25,5 +24,6 @@
 * Gestion des pseudos inapproprié ou similaire à un existant
 
 # En cours:
+* interface d'accueil (Margot)
 
 # Terminé:
