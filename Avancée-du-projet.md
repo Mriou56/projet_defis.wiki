@@ -1,11 +1,11 @@
 A faire pour version alpha:
-* page d'accueil
-* page de connexion
+* interface d'accueil
+* interface de connexion
 * Barre de navigation
-* page d'amis (bouton retour après recherche)
-* page de profil
-* page de vote
-* page de classement de la semaine
+* interface d'amis (bouton retour après recherche)
+* interface de profil
+* interface de vote
+* interface de classement de la semaine
 
 En cours:
 
