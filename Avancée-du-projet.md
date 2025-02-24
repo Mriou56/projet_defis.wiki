@@ -1,10 +1,9 @@
 # A faire:
 
 ## Alpha
-* interface d'amis (bouton retour après recherche) (Julien)
 * interface de profil (Margot)
 * interface de vote (Julien)
-* interface de classement de la semaine (Julien)
+
 
 ## Ultérieurement
 * Gestion d'amis
@@ -25,5 +24,7 @@
 * interface de connexion (Matthieu)
 * Barre de navigation (Matthieu)
 * interface d'accueil (Margot)
+* interface de classement de la semaine (Julien)
+* interface d'amis (Julien)
 
 # Terminé:
