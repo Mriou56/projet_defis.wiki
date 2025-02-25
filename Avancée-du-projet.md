@@ -1,7 +1,6 @@
 # A faire:
 
 ## Alpha
-* interface de vote (Julien)
 
 
 ## Ultérieurement
@@ -26,5 +25,6 @@
 * interface de classement de la semaine (Julien)
 * interface d'amis (Julien)
 * interface de profil (Margot)
+* interface de vote (Julien)
 
 # Terminé:
