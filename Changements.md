@@ -1,0 +1,1 @@
+* Ajouter un bouton de validation lors du vote après avoir choisi la note (Et non pas validé automatiquement après le choix de note)
