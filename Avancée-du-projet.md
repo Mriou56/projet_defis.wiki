@@ -5,7 +5,6 @@
 
 ## Ultérieurement
 * Gestion d'amis
-* Création de compte / Login
 * Upload de défis
 * Gestion des votes
 * Gestion des classements
@@ -19,7 +18,7 @@
 * Gestion des pseudos inapproprié ou similaire à un existant
 
 # En cours:
-* interface de connexion (Matthieu)
+
 * Barre de navigation (Matthieu)
 * interface d'accueil (Margot)
 * interface de classement de la semaine (Julien)
@@ -28,3 +27,5 @@
 * interface de vote (Julien)
 
 # Terminé:
+* interface de connexion (Matthieu)
+* Création de compte / Login (Matthieu)
