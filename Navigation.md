@@ -1,13 +1,13 @@
 ### Context
 
-La navigation est gérée dans MainScreen.kt. La liste des pages (view, écrans jsp comment appeler ça) est déclarée dans l'enum `MainScreen`.
+La navigation est gérée dans MainScreen.kt. La liste des pages (view, écrans jsp comment appeler ça) est déclarée dans l'enum `AppScreen`.
 
 ### Détails
 
-Le composant `MainApp` est divisé en 3 parties :
-1. La `MainAppBar`, qui est la barre du haut et qui n'apparaît pas sur les pages de login et de register.
-2. Le `NavHost`, qui permet d'afficher le contenu des pages.
-3. La `MainBottomBar`, qui apparaît pour naviguer entre les pages principales.
+Le composant `AppNavigation` est divisé en 3 parties :
+1. La `TopBar`, qui est la barre du haut et qui n'apparaît pas sur les pages de login et de register (la function `shouldShowNavigationBars(screen: AppScreen): Boolean` return un true lorsqu'il faut l'afficher).
+2. Le `AppNavHost`, qui permet d'afficher le contenu des pages.
+3. La `BottomNavigationBar`, qui apparaît pour naviguer entre les pages principales.
 
 Lors de la connexion, on réinitialise la stack de navigation à zéro avec la fonction `navigateWithClearingStack(navController: NavHostController, screenToNavigate: MainScreen)`.
 
