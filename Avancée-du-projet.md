@@ -15,7 +15,6 @@
 
 
 # En cours:
-* Mode défis/vote de l'application côté serveur (Matthieu)
 * Gestion des classements (Julien)
 * interface d'accueil (Margot)
 * interface de classement de la semaine (Julien)
@@ -25,6 +24,7 @@
 * Affichage des défis aléatoire pour 1 semaine (Margot)
 
 # Terminé:
+* Mode défis/vote de l'application côté serveur (Matthieu)
 * Gestion d'amis (Matthieu)
 * Interface de connexion (Matthieu)
 * Création de compte / Login (Matthieu)
