@@ -2,9 +2,9 @@
 ## Beta
 * Gestion des votes
 * Upload de défis
+* Sauvegarde des défis
 
 ## Ultérieurement
-* Sauvegarde des défis
 * Sharesheet classement et défis
 
 ## Idéalement
