@@ -1,5 +1,5 @@
 # A faire:
-## Alpha
+## Beta
 * Gestion des votes
 * Upload de défis
 
