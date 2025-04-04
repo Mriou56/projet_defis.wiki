@@ -1,10 +1,9 @@
 # A faire:
-## Beta
+## Alpha
+* Gestion des votes
+* Upload de défis
 
 ## Ultérieurement
-* Gestion d'amis
-* Upload de défis
-* Gestion des votes
 * Sauvegarde des défis
 * Sharesheet classement et défis
 
@@ -16,7 +15,7 @@
 
 
 # En cours:
-
+* Mode défis/vote de l'application côté serveur (Matthieu)
 * Gestion des classements (Julien)
 * interface d'accueil (Margot)
 * interface de classement de la semaine (Julien)
@@ -26,6 +25,7 @@
 * Affichage des défis aléatoire pour 1 semaine (Margot)
 
 # Terminé:
+* Gestion d'amis (Matthieu)
 * Interface de connexion (Matthieu)
 * Création de compte / Login (Matthieu)
 * Barre de navigation (Matthieu)
