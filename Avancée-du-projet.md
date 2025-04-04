@@ -5,6 +5,7 @@
 * Sauvegarde des défis
 
 ## Ultérieurement
+* Gestion des classements
 * Sharesheet classement et défis
 
 ## Idéalement
@@ -13,14 +14,10 @@
 * Suppression de compte
 * Gestion des pseudos inapproprié ou similaire à un existant
 
-
 # En cours:
-* Gestion des classements (Julien)
+* Gestion des classements
 * interface d'accueil (Margot)
-* interface de classement de la semaine (Julien)
-* interface d'amis (Julien)
 * interface de profil (Margot)
-* interface de vote (Julien)
 * Affichage des défis aléatoire pour 1 semaine (Margot)
 
 # Terminé:
@@ -30,3 +27,6 @@
 * Création de compte / Login (Matthieu)
 * Barre de navigation (Matthieu)
 * Gestion affichage semaine/week-end (Margot)
+* interface de vote (Julien)
+* interface de classement de la semaine (Julien)
+* interface d'amis (Julien)
