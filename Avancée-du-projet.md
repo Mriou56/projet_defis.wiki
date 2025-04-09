@@ -1,7 +1,5 @@
 # A faire:
 ## Beta
-* Gestion des votes
-* Sauvegarde des défis
 
 ## Ultérieurement
 * Gestion des classements
@@ -15,9 +13,7 @@
 
 # En cours:
 * Gestion des classements
-* Gestion de l'aléatoire du défi coté cloud (Margot)
-* Affichage des défis réalisés par l'utilisateur (Margot)
-* Upload un défi (Julien)
+* Gestion des votes (Julien et Margot)
 
 # Terminé:
 * Mode défis/vote de l'application côté serveur (Matthieu)
@@ -32,3 +28,7 @@
 * interface d'accueil (Margot)
 * interface de profil (Margot)
 * Affichage d'un défi aléatoire (Margot)
+* Sauvegarde des défis (Matthieu et Margot)
+* Gestion de l'aléatoire du défi coté cloud (Margot)
+* Affichage des défis réalisés par l'utilisateur (Margot)
+* Upload un défi (Julien)
