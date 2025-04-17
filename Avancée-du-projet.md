@@ -2,8 +2,9 @@
 ## Beta
 
 ## Ultérieurement
-* Gestion des classements
 * Sharesheet classement et défis
+* Classement de la semaine
+* Classement de la semaine dernière
 
 ## Idéalement
 * Paramètres
@@ -12,10 +13,13 @@
 * Gestion des pseudos inapproprié ou similaire à un existant
 
 # En cours:
+* Diapos de présentation (Julien et Margot)
+* Vidéo de présentation (Julien et Margot)
 * Gestion des classements
-* Gestion des votes (Julien et Margot)
+* Terminer les votes entre les amis (Julien et Margot)
 
 # Terminé:
+* Gestion des votes
 * Mode défis/vote de l'application côté serveur (Matthieu)
 * Gestion d'amis (Matthieu)
 * Interface de connexion (Matthieu)
