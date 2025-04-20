@@ -16,9 +16,9 @@
 * Diapos de présentation (Julien et Margot)
 * Vidéo de présentation (Julien et Margot)
 * Gestion des classements
-* Terminer les votes entre les amis (Julien et Margot)
 
 # Terminé:
+* Terminer les votes entre les amis (Julien et Margot)
 * Gestion des votes
 * Mode défis/vote de l'application côté serveur (Matthieu)
 * Gestion d'amis (Matthieu)
