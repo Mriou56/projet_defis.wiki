@@ -4,7 +4,6 @@
 ## Ultérieurement
 * Sharesheet classement et défis
 * Classement de la semaine
-* Classement de la semaine dernière
 
 ## Idéalement
 * Paramètres
@@ -13,9 +12,7 @@
 * Gestion des pseudos inapproprié ou similaire à un existant
 
 # En cours:
-* Diapos de présentation (Julien et Margot)
-* Vidéo de présentation (Julien et Margot)
-* Gestion des classements
+
 
 # Terminé:
 * Terminer les votes entre les amis (Julien et Margot)
@@ -36,3 +33,7 @@
 * Gestion de l'aléatoire du défi coté cloud (Margot)
 * Affichage des défis réalisés par l'utilisateur (Margot)
 * Upload un défi (Julien)
+* Classement de la semaine dernière (Margot)
+* Diapos de présentation (Julien et Margot)
+* Vidéo de présentation (Julien et Margot)
+* Gestion des classements (Margot)
