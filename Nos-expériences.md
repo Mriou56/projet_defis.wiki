@@ -5,3 +5,5 @@ Pour ma part au début de ce projet mis à part les exercices fait en cours je n
 ## Julien ERARD
 
 ## Matthieu FLACELIERE
+
+De mon côté, j'avais déjà une expérience préalable en développement Android, acquise à travers un cours qui nous laissait une grande autonomie. Cependant, cette approche m’avait fait passer à côté de nombreuses bonnes pratiques propres au développement mobile. Ce projet m’a donc permis de me replonger dans cet environnement, tout en approfondissant les bonnes pratiques, notamment en ce qui concerne l’architecture MVVM. J’aurais également aimé avoir l’opportunité de tester une alternative à Firebase, afin d’élargir ma connaissance des solutions backend pour applications mobiles.
