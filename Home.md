@@ -15,13 +15,13 @@ Ce projet utilise :
 
 # Structure de l'application
 - `app/friendchallenge/component` : Dossier avec des composables utilisables dans différentes interface pour fragmenter le code
-- `app/friendchallenge/data` : Dossier permettant la récupération ou le stockage de données
+- `app/friendchallenge/data` : Dossier permettant le stockage de données qui vont transiter entre les views
 - `app/friendchallenge/model` : Dossier rassemblant tous les modèles utilisé pour l'application
-- `app/friendchallenge/navigation` : Dossier composé de tous les interfaces et composables nécessaires à la navigation au sein de l'application.
-- `app/friendchallenge/screen` : Dossier composé de toutes les interfaces graphiques de notre application
+- `app/friendchallenge/navigation` : Dossier composé des composants nécessaires au bon fonctionnement de la navigation au sein de l'application.
+- `app/friendchallenge/screen` : Dossier composé de toutes les écrans de notre application
 - `app/friendchallenge/ui` : Dossier rassemblant les fichiers propre à l'identité visuelle de notre application
-- `app/friendchallenge/utils` : Dossier rassemblant toutes les fonctions propres à l'utilisation de Firebase
-- `app/friendchallenge/viewmodel` : Dossier rassemblant tous les modèles utilisé pour l'application
+- `app/friendchallenge/utils` : Dossier rassemblant toutes les fonctions utiles dans toute l'application
+- `app/friendchallenge/viewmodel` : Dossier rassemblant tous les viewmodel utilisé pour l'application
 
 
 
