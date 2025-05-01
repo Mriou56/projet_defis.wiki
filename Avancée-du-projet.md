@@ -3,7 +3,6 @@
 
 ## Ultérieurement
 * Sharesheet classement et défis
-* Classement de la semaine
 
 ## Idéalement
 * Paramètres
@@ -37,3 +36,4 @@
 * Diapos de présentation (Julien et Margot)
 * Vidéo de présentation (Julien et Margot)
 * Gestion des classements (Margot)
+* Classement de la semaine
