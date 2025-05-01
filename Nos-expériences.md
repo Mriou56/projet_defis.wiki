@@ -3,6 +3,7 @@
 Pour ma part au début de ce projet mis à part les exercices fait en cours je n'avais aucune expérience en programmation d'applications mobile. J'avais déjà programmé des sites WEB et des bases de données en utilisant du SQL mais vu que nous avons choisi d'utiliser Firebase pour notre base de données qui utilise du NoSQL j'ai du revoir ma façon d'organiser les bases de données. Mon expérience m'aura quand même servit du point de vue de l'organisation pour travailler sur le projet. Ce projet m'aura donc beaucoup appris que ce soit sur la programmation d'une application ou l'utilisation de Firebase comme outils de gestion de base de données.
 
 ## Julien ERARD
+Dans mon cas c'était le premier projet en développement Android, les seuls autres expériences semblables était le développement web lors de mon dernier semestre et les exercices qui nous avons fait pour ce cours. Je trouve que l'expérience était très enrichissante, que ce soit dans l'apprentissage brut d'Android Studio (utilisation de Jetpack Compose ou FireBase) ou que ce soit dans la réflexion de l'application pour répondre à une demande ou résoudre un problème. Je me vois utilisé ces compétences très bien pour un projet en entreprise ou pour un projet personnel.
 
 ## Matthieu FLACELIERE
 
